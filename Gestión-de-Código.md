@@ -3,7 +3,7 @@
 ## Gestión del Código
 
 ### Alojamiento del Código
-- **Repositorio**: [link ](https://github.com/Camyo-ISPP/CamyoApp)
+- **Repositorio**: [link del Repositorio ](https://github.com/Camyo-ISPP/CamyoApp)
 - **Plataforma**: GitHub, utilizado por ambos equipos para una mejor cohesión.
 
 ### Proceso de Integración y Despliegue Continuo
