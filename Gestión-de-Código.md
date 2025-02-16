@@ -193,7 +193,7 @@ Ejemplo:
 ```html
 Tarea :
 >  Sign-up validation
-Description:
+Descripción:
 >  - Notify the user, onscreen, that an email has been sent.
 >  - Wait for the code to be sent and send it one it is entered.
 Issues Relacionadas:
