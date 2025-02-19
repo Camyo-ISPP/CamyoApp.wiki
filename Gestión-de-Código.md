@@ -35,7 +35,7 @@ El equipo ha decidido crear una rama para cada tarea o incidencia. Las ramas seg
 ```
 <frontend/backend>/incidencia_<número_de_tarea>/<nombre_de_tarea>
 ```
-Entre las excepciones, se incluye la rama "main", que funcionará como la rama principal destinada al despliegue, la rama "build", que se empleará para realizar cambios específicos en la configuración del entorno y la rama documentation, que se usará para añadir la documentación del grupo.
+Entre las excepciones, se incluye la rama "main", que funcionará como la rama principal destinada al despliegue, la rama "build", que se empleará para realizar cambios específicos en la configuración del entorno.
 
 ### 1.1 Cierre de tareas:
 
