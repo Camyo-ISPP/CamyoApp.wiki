@@ -43,7 +43,7 @@ El encargado de una tarea creará sus propias _pull requests_. Él mismo, o en s
 
 Si el revisor aprueba la _pull request_, éste se encargará en el momento de hacer _merge_. Si no la aprueba, el revisor dejará abierta la _pull request_, y escribirá sus comentarios en ella. Se notificará al encargado de la tarea para que revise los errores. Una vez supuestamente arreglados, los cambios aparecerán en la misma _pull request_, y se volverá a empezar este ciclo.
 
-Una vez se le ha hecho _merge_ a una tarea y se ha cerrado, el encargado de la tarea para la cual se ha creado la rama, se encargará de borrar la rama.
+Una vez se le ha hecho _merge_ a una tarea y se ha cerrado, el encargado de la tarea para la cual se ha creado la rama, se encargará de borrarla.
 
 ---
 ## 2.  Política de Commits
