@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <strong>© 2023 Camyo</strong> - Todos los derechos reservados.
+  <strong>© 2025 Camyo</strong> - Todos los derechos reservados.
 </p>
 
 <p align="center">
